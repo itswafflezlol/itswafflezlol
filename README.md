@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xwqfflez.sillydev.app">website</a> ·
+  <a href="https://xwqfflez.lol">website</a> ·
   <a href="https://discord.gg/A7NNfAN6c4">discord</a>
 </p>
 
@@ -69,6 +69,6 @@ fuel: waffles
 
 ## contact
 
-**website:** [xwqfflez.sillydev.app](https://xwqfflez.sillydev.app)
+**website:** [xwqfflez.lol](https://xwqfflez.lol)
 
 **discord:** [discord.gg/A7NNfAN6c4](https://discord.gg/A7NNfAN6c4)
