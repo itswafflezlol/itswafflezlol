@@ -18,13 +18,10 @@
 
 ## about
 
-<img align="right" src="assets/mascot.svg" alt="wafflez minecraft mascot" width="145" />
-
 i’m **wafflez**, a systems, devops and minecraft network engineer with **7+ years** building servers, proxies, infrastructure, plugin systems and complete network setups.
 
 i own **wafflemc**, run **klayz**, and own **kivlo**. most of my work is practical: making minecraft networks stable, maintainable and ready for real players.
 
-<br clear="right" />
 
 ```yaml
 focus:
